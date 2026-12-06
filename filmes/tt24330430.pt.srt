@@ -1,11 +1,11 @@
 ﻿1
 00:02:24,879 --> 00:02:27,479
-Venha logo, garota!
-- Que é aquele? - Ei, vamos!
+Vamos. rápido!
+- O Que foi? - Ei, vamos!
 
 2
 00:02:27,560 --> 00:02:29,240
-Venha rápido. Outro aluno pulou.
+Venha rápido. Outra aluna pulou.
 
 3
 00:02:29,919 --> 00:02:30,759
@@ -13,7 +13,7 @@ Vamos, garota!
 
 4
 00:02:35,120 --> 00:02:36,280
-Olá, Swetha!
+Swetha!
 
 5
 00:03:15,639 --> 00:03:18,960
